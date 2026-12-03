@@ -1,0 +1,3 @@
+# Laura Robayna — maqueta 0.1
+Prototipo estático, sin backend. Abrir index.html o publicar los archivos en la raíz de un repositorio GitHub. En Settings > Pages elegir Deploy from a branch, main, /(root). No subir datos privados: GitHub Pages puede ser público. La etiqueta noindex solicita a buscadores no indexar, pero no restringe el acceso.
+Los precios, ofertas, estadísticas y pantallas de administración son ilustrativos. No hay pagos, autenticación, almacenamiento de cambios ni contenido protegido real. El carrito funciona en memoria hasta recargar. Las fotografías y textos son material de referencia aportado por el usuario. Confirmar autorización de publicación y selección definitiva con Laura.
